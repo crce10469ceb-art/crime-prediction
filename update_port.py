@@ -1,0 +1,5 @@
+content = open('simple_backend.py').read()
+content = content.replace('port=5000', 'port=5001')
+content = content.replace('http://localhost:5000', 'http://localhost:5001')
+open('simple_backend.py', 'w').write(content)
+print('Updated to port 5001')
